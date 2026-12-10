@@ -38,12 +38,12 @@ Hello there, My name is **Pavankumar Srinivas Puradi** I am a **Master of Engine
 
 ## 🚀 Projects
 
-<h3 align="left">
+<h4 align="left">
   ⭐ V2X based Cooperative Perception &nbsp;
   <a href="https://github.com/Pavankumarsp02/late_fusion_yolos_cpp.git">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" valign="middle" />
   </a>
-</h3>
+</h4>
 
 * Developed a V2X based perception system using YOLOs-Cpp.
 * Implemented the complete system logic and node communication using ROS2 Jazzy.
@@ -51,6 +51,13 @@ Hello there, My name is **Pavankumar Srinivas Puradi** I am a **Master of Engine
 * Utilised RViz2 to provide real time visualization of fused sensor data.
 * Evaluated detection performance and system reliability in complex environmental scenarios.
 * Developed in Linux (Ubuntu 24.04) and utilised docker for efficient deployment of model.
+
+⭐ **Lithium-ion BMS Architecture with ESP32**
+* Designed and developed a Battery Management System (BMS) architecture for custom-built lithium-ion battery packs centered around an ESP32 microcontroller.
+* Integrated an **INA219 sensor** to sample battery voltage, current, and power at 1 Hz under varying load conditions.
+* Configured the ESP32 to automatically log per-second measurement data to an onboard SD card module for offline evaluation.
+* Built a **Python (Pandas)** workflow to read, clean, and filter raw measurement logs extracted from the SD card.
+* Implemented a **Coulomb counting** model in **MATLAB/Simulink** to compute and track the battery's State of Charge (SOC) from the filtered test datasets.
 
 ⭐ **Automatic Vehicle Speed Control using Bluetooth Low energy (BLE)**
 * Designed & Prototyped **Custom PCB board** integrating an **ESP32** µcontroller & on-board DC-DC power regulation.
@@ -63,8 +70,21 @@ Hello there, My name is **Pavankumar Srinivas Puradi** I am a **Master of Engine
 ⭐ **Geometric Optimisation of Interconnection Layers in IGBT/Diode**
 * Performed experimental validation of silver sintering layers to optimize semiconductor package reliability.
 * Developed automated simulation workflows to predict material behavior using **Ansys Mechanical**.
-* Optimized material usage by **59.55%** through structured DOE (Design of Experiments) and simulation.
+* Optimized material usage by **17.8%** through structured DOE (Design of Experiments) and simulation.
 * Validated model against peer-reviewed literature to ensure predictive accuracy and reliability.
+
+⭐ **Terrain Adaptive Rover with Active Suspension System**
+* Engineered a physical rover prototype equipped with an active suspension system built for varying terrain conditions.
+* Integrated active suspension functionality to adapt dynamically to changing surfaces in real time.
+* Designed mechanical **suspension kinematics** engineered to support variable damping behavior.
+* Implemented user-selectable operating modes to adjust mechanical damping directly based on user input.
+
+⭐ **Automatic Emergency Braking System for Heavy Goods Vehicles (Prototype)**
+* Integrated an **ultrasonic sensor** to detect obstacles ahead of the vehicle in a physical environment.
+* Configured two-stage distance thresholds for **deceleration** and **emergency braking** within the control logic.
+* Implemented an early-warning stage that cuts vehicle acceleration and triggers an audible **beep alert** when an obstacle enters the deceleration range.
+* Programmed automatic **braking intervention** to take control and bring the vehicle to a complete stop once an obstacle reaches the braking limit.
+* Calibrated the ultrasonic sensors and **debugged sensor data** errors to ensure reliable operation under real-world conditions.
 
 ⭐ **Smart Shopping Cart with Weight Verification**
 * Integrated barcode scanner for rapid product entry and digital cart management.
